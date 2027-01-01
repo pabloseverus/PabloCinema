@@ -20,7 +20,7 @@ sources = {
  'selection16': ('List_of_Mubi_films', None),
  'program17': ('List_of_Searchlight_Pictures_films', None),
  'program50': ('List_of_Bleecker_Street_films', None),
- 'selection32': ('criterion-new', None),
+ 'selection32': ('List_of_films_in_the_Criterion_Collection', None),
  'program49': ('Janus_Films', None),
 }
 def text(cell):
@@ -49,14 +49,15 @@ def extract(html,anchor,key):
  for x in soup.select('sup, .sortkey, .reference, .mw-editsection'):x.decompose()
  found=[]
  if key=='selection32':
-  for row in soup.select('table tr'):
-   cells=row.select('td')
-   if len(cells)<4:continue
-   stamp=next((year(text(c)) for c in reversed(cells) if re.fullmatch(r'\d{4}',text(c))),0)
-   label=next((clean(text(a)) for a in row.select('a[href*="/films/"]') if text(a)), '')
-   if not label and len(cells)>=6:label=clean(text(cells[2]))
-   if label and 1880<stamp<=today.year:found.append(f'{label}:{stamp}')
-  return found[:14]
+  for table in soup.select('table.wikitable'):
+   for cells in rows(table):
+    if len(cells)<3:continue
+    number=re.match(r'^(1[1-9]\d{2}|[2-9]\d{3})\b',text(cells[0]).replace(',',''))
+    if not number:continue
+    title=cells[1].find('i') or cells[1].find('a')
+    stamp=next((year(text(c)) for c in cells[2:5] if re.fullmatch(r'\d{4}',text(c))),0)
+    if title and 1880<stamp<=today.year:found.append((int(number[1]),clean(text(title)),stamp))
+  return [f'{n}:{y}' for _,n,y in sorted(found,reverse=True)[:14] if n]
  for table in soup.select('table.wikitable'):
   if anchor and anchor not in text(table):continue
   records=list(rows(table))
@@ -103,7 +104,6 @@ def extract(html,anchor,key):
 
 def fetch(slug):
  url='https://en.wikipedia.org/wiki/'+quote(slug,safe="_'")
- if slug=='criterion-new':url='https://www.criterion.com/shop/collection/507-new-releases/list'
  req=urllib.request.Request(url,headers={'User-Agent':'PabloCinema/2.0 (https://github.com/pabloseverus/PabloCinema)'})
  with urllib.request.urlopen(req,timeout=15) as response:return response.read().decode('utf-8')
 def merge(old,films):
@@ -114,15 +114,24 @@ def merge(old,films):
  return result[:480]
 
 def weekly():
- # Rotate within the existing editorial selections once each Monday.
- week=today.strftime('%G-W%V')
- for k in ['program19','selection20','selection21']+['program'+str(i) for i in range(22,29)]:
+ # Keep the original hand-picked titles and feature a different film each week.
+ extras={
+  'program19':['The Player:1992','Pierrot le Fou:1965','The Big Short:2015','Wayne’s World:1992','The Holy Mountain:1973','Kiss Kiss Bang Bang:2005'],
+  'selection20':['Tropical Malady:2004','Love Is Strange:2014','The Handmaiden:2016','My Beautiful Laundrette:1985','Happy Together:1997','The Watermelon Woman:1996'],
+  'selection21':['Perfect Days:2023','Frances Ha:2012','Taipei Story:1985','The Lonely Guy:1984','The Green Ray:1986','Chungking Express:1994'],
+  'program22':['Eraserhead:1977','Cure:1997','Nope:2022','The Sound of Music:1965','The Guilty:2018','The Zone of Interest:2023'],
+  'program23':['Vagabond:1985','Never Rarely Sometimes Always:2020','The Headless Woman:2008','Certain Women:2016','Fish Tank:2009','The Piano:1993'],
+  'program24':['The Wrestler:2008','Fox and His Friends:1975','The Swimmer:1968','The Rider:2017','Magic Mike:2012','Beau Travail:1999'],
+  'program25':['Stray Dogs:2013','The Turin Horse:2011','An Elephant Sitting Still:2018','The Death of Mr. Lazarescu:2005','Gerry:2002','The River:1997'],
+  'program26':['Fat Girl:2001','Frontier(s):2007','Calvaire:2004','Twentynine Palms:2003','Romance:1999','Inside:2007'],
+  'program27':['The Babadook:2014','Get Out:2017','Saint Maud:2019','The Others:2001','The Wailing:2016','Nope:2022'],
+  'program28':['Paprika:2006','Lost Highway:1997','The Science of Sleep:2006','Belle de Jour:1967','Holy Motors:2012','The Fall:2006']}
+ slot=(today.toordinal()-1)//7
+ for k,options in extras.items():
   row=data[k]
-  if row.get('week')==week:continue
-  films=row['films']
-  row['films']=films[1:]+films[:1]
-  row['week']=week
-
+  if 'editorial' not in row:row['editorial']=row['films'][:]
+  row['films']=merge(row['editorial'],[options[slot%len(options)]])
+  row['week']=today.strftime('%G-W%V')
 def main():
  ok=0
  for key,(slug,anchor) in sources.items():
