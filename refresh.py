@@ -20,7 +20,7 @@ sources = {
  'selection16': ('List_of_Mubi_films', None),
  'program17': ('List_of_Searchlight_Pictures_films', None),
  'program50': ('List_of_Bleecker_Street_films', None),
- 'selection32': ('List_of_Criterion_Collection_releases', None),
+ 'selection32': ('criterion-new', None),
  'program49': ('Janus_Films', None),
 }
 def text(cell):
@@ -48,6 +48,15 @@ def extract(html,anchor,key):
  soup=BeautifulSoup(html,'html.parser')
  for x in soup.select('sup, .sortkey, .reference, .mw-editsection'):x.decompose()
  found=[]
+ if key=='selection32':
+  for row in soup.select('table tr'):
+   cells=row.select('td')
+   if len(cells)<4:continue
+   stamp=next((year(text(c)) for c in reversed(cells) if re.fullmatch(r'\d{4}',text(c))),0)
+   label=next((clean(text(a)) for a in row.select('a[href*="/films/"]') if text(a)), '')
+   if not label and len(cells)>=6:label=clean(text(cells[2]))
+   if label and 1880<stamp<=today.year:found.append(f'{label}:{stamp}')
+  return found[:14]
  for table in soup.select('table.wikitable'):
   if anchor and anchor not in text(table):continue
   records=list(rows(table))
@@ -94,6 +103,7 @@ def extract(html,anchor,key):
 
 def fetch(slug):
  url='https://en.wikipedia.org/wiki/'+quote(slug,safe="_'")
+ if slug=='criterion-new':url='https://www.criterion.com/shop/collection/507-new-releases/list'
  req=urllib.request.Request(url,headers={'User-Agent':'PabloCinema/2.0 (https://github.com/pabloseverus/PabloCinema)'})
  with urllib.request.urlopen(req,timeout=15) as response:return response.read().decode('utf-8')
 def merge(old,films):
@@ -120,6 +130,7 @@ def main():
    films=extract(fetch(slug),anchor,key)
    if not films:raise ValueError('no validated rows')
    row=data[key]
+   if key=='selection16':films=[f.replace('La bola negra:2027','La bola negra:2026') for f in films]
    row['films']=merge(row['films'],films)
    ok+=1
    print(key,len(films),ascii(films[:3]),flush=True)
