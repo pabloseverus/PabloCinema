@@ -1,0 +1,30 @@
+name: Cinema refresh
+on:
+  schedule:
+    - cron: '23 22 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['refresh.py', '.github/workflows/cinema.yml']
+permissions:
+  contents: write
+concurrency: cinema-refresh
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Read film lists
+        run: |
+          python3 -m venv "$RUNNER_TEMP/cinema"
+          "$RUNNER_TEMP/cinema/bin/pip" install -q beautifulsoup4==4.13.4
+          "$RUNNER_TEMP/cinema/bin/python" refresh.py
+      - name: Publish changed collections only
+        run: |
+          git diff --quiet -- collections.json && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- collections.json
+          git commit -m 'Update film selections'
+          git push origin HEAD:main
