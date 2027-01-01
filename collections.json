@@ -2,6 +2,20 @@
   "selection16": {
     "title": "MUBI 发行选映",
     "films": [
+      "La bola negra:2027",
+      "What Remains:2026",
+      "The Fall of Sir Douglas Weatherford:2026",
+      "Teenage Sex and Death at Camp Miasma:2026",
+      "Sound of Falling:2026",
+      "Sirāt:2026",
+      "Rosebush Pruning:2026",
+      "Ratchapoom Boonbunchachoke:2026",
+      "Pulp  What Do You Do for an Encore?:2026",
+      "Pompei  Below the Clouds:2026",
+      "Nuisance Bear:2026",
+      "No Other Choice:2026",
+      "My Undesirable Friends  Part II – Exile:2026",
+      "Minotaur:2026",
       "The Substance:2024",
       "Decision to Leave:2022",
       "Fallen Leaves:2023",
@@ -16,6 +30,20 @@
   "program17": {
     "title": "探照灯选映",
     "films": [
+      "Wild Horse Nine:2026",
+      "Super Troopers 3:2026",
+      "Ready or Not 2  Here I Come:2026",
+      "In the Blink of an Eye:2026",
+      "Behemoth!:2026",
+      "The Testament of Ann Lee:2025",
+      "The Roses:2025",
+      "Rental Family:2025",
+      "O'Dessa:2025",
+      "Is This Thing On?:2025",
+      "The Supremes at Earl's All-You-Can-Eat:2024",
+      "The Greatest Hits:2024",
+      "Suncoast:2024",
+      "Nightbitch:2024",
       "Poor Things:2023",
       "The Banshees of Inisherin:2022",
       "All of Us Strangers:2023",
@@ -29,7 +57,6 @@
   "program19": {
     "title": "打破第四堵墙",
     "films": [
-      "Annie Hall:1977",
       "Ferris Bueller's Day Off:1986",
       "Funny Games:1997",
       "High Fidelity:2000",
@@ -38,13 +65,14 @@
       "The Purple Rose of Cairo:1985",
       "Deadpool:2016",
       "Orlando:1992",
-      "The Wolf of Wall Street:2013"
-    ]
+      "The Wolf of Wall Street:2013",
+      "Annie Hall:1977"
+    ],
+    "week": "2026-W53"
   },
   "selection20": {
     "title": "酷儿电影选映",
     "films": [
-      "Brokeback Mountain:2005",
       "Weekend:2011",
       "Beau Travail:1999",
       "All of Us Strangers:2023",
@@ -54,13 +82,14 @@
       "God's Own Country:2017",
       "Stranger by the Lake:2013",
       "Passages:2023",
-      "Happy Together:1997"
-    ]
+      "Happy Together:1997",
+      "Brokeback Mountain:2005"
+    ],
+    "week": "2026-W53"
   },
   "selection21": {
     "title": "都市孤独选映",
     "films": [
-      "Lost in Translation:2003",
       "Her:2013",
       "Rebels of the Neon God:1992",
       "Taxi Driver:1976",
@@ -69,98 +98,109 @@
       "The Apartment:1960",
       "Oslo August 31st:2011",
       "Chungking Express:1994",
-      "Fallen Angels:1995"
-    ]
+      "Fallen Angels:1995",
+      "Lost in Translation:2003"
+    ],
+    "week": "2026-W53"
   },
   "program22": {
     "title": "声音与空间",
     "films": [
-      "The Zone of Interest:2023",
       "Memoria:2021",
       "The Conversation:1974",
       "Blow Out:1981",
       "Sound of Metal:2019",
       "Under the Skin:2013",
       "Arrival:2016",
-      "Berberian Sound Studio:2012"
-    ]
+      "Berberian Sound Studio:2012",
+      "The Zone of Interest:2023"
+    ],
+    "week": "2026-W53"
   },
   "program23": {
     "title": "女性视角",
     "films": [
-      "Cleo from 5 to 7:1962",
       "The Piano:1993",
       "The Lost Daughter:2021",
       "The Assistant:2019",
       "The Substance:2024",
       "Mustang:2015",
       "The Souvenir:2019",
-      "Aftersun:2022"
-    ]
+      "Aftersun:2022",
+      "Cleo from 5 to 7:1962"
+    ],
+    "week": "2026-W53"
   },
   "program24": {
     "title": "男性身体与欲望",
     "films": [
-      "Beau Travail:1999",
       "Querelle:1982",
       "The Living End:1992",
       "Sauvage:2018",
       "God's Own Country:2017",
       "The Power of the Dog:2021",
       "Beach Rats:2017",
-      "The Way He Looks:2014"
-    ]
+      "The Way He Looks:2014",
+      "Beau Travail:1999"
+    ],
+    "week": "2026-W53"
   },
   "program25": {
     "title": "慢电影",
     "films": [
-      "Goodbye Dragon Inn:2003",
       "Still Life:2006",
       "Uncle Boonmee Who Can Recall His Past Lives:2010",
       "Sátántangó:1994",
       "Stalker:1979",
-      "An Elephant Sitting Still:2018"
-    ]
+      "An Elephant Sitting Still:2018",
+      "Goodbye Dragon Inn:2003"
+    ],
+    "week": "2026-W53"
   },
   "program26": {
     "title": "法国新极端主义",
     "films": [
-      "Trouble Every Day:2001",
       "Irreversible:2002",
       "Martyrs:2008",
       "Inside:2007",
       "High Tension:2003",
-      "In My Skin:2002"
-    ]
+      "In My Skin:2002",
+      "Trouble Every Day:2001"
+    ],
+    "week": "2026-W53"
   },
   "program27": {
     "title": "作者恐怖",
     "films": [
-      "Hereditary:2018",
       "Get Out:2017",
       "The Witch:2015",
       "Possession:1981",
       "Raw:2016",
       "Suspiria:2018",
       "The Lighthouse:2019",
-      "It Follows:2014"
-    ]
+      "It Follows:2014",
+      "Hereditary:2018"
+    ],
+    "week": "2026-W53"
   },
   "program28": {
     "title": "梦境与超现实",
     "films": [
-      "Mulholland Drive:2001",
       "Inland Empire:2006",
       "Persona:1966",
       "The Discreet Charm of the Bourgeoisie:1972",
       "Perfect Blue:1997",
       "The Holy Mountain:1973",
-      "Last Year at Marienbad:1961"
-    ]
+      "Last Year at Marienbad:1961",
+      "Mulholland Drive:2001"
+    ],
+    "week": "2026-W53"
   },
   "program29": {
     "title": "戛纳 · 金棕榈",
     "films": [
+      "Fjord:2026",
+      "It Was Just an Accident:2025",
       "Anora:2024",
       "Anatomy of a Fall:2023",
       "Triangle of Sadness:2022",
@@ -174,6 +214,8 @@
   "program30": {
     "title": "威尼斯 · 金狮",
     "films": [
+      "Woman Unknown:2026",
+      "Father Mother Sister Brother:2025",
       "The Room Next Door:2024",
       "Poor Things:2023",
       "All the Beauty and the Bloodshed:2022",
@@ -187,6 +229,8 @@
   "program31": {
     "title": "柏林 · 金熊",
     "films": [
+      "Yellow Letters:2026",
+      "Dreams (Sex Love):2025",
       "Dahomey:2024",
       "On the Adamant:2023",
       "Alcarràs:2022",
@@ -229,6 +273,18 @@
   "program49": {
     "title": "Janus Films 选映",
     "films": [
+      "Vermiglio:2025",
+      "The Shrouds:2025",
+      "Cloud:2025",
+      "Caught by the Tides:2025",
+      "Tótem:2024",
+      "Misericordia:2024",
+      "Flow:2024",
+      "Evil Does Not Exist:2024",
+      "All We Imagine as Light:2024",
+      "About Dry Grasses:2024",
+      "The Beast:2023",
+      "Last Summer:2023",
       "Seven Samurai:1954",
       "The Seventh Seal:1957",
       "Persona:1966",
@@ -240,6 +296,20 @@
   "program50": {
     "title": "Bleecker Street 选映",
     "films": [
+      "Victorian Psycho:2026",
+      "Tender Loving Care:2026",
+      "Stray Kids  The dominATE Experience:2026",
+      "Stop! That! Train!:2026",
+      "Slanted:2026",
+      "Musk:2026",
+      "Hadestown  The Musical:2026",
+      "George Michael  The Faith Tour:2026",
+      "A Talent for Murder:2026",
+      "This Is Spinal Tap:2025",
+      "The Wedding Banquet:2025",
+      "Spinal Tap II  The End Continues:2025",
+      "Relay:2025",
+      "Rebuilding:2025",
       "Captain Fantastic:2016",
       "Leave No Trace:2018",
       "Logan Lucky:2017",
@@ -251,6 +321,7 @@
   "program51": {
     "title": "奥斯卡 · 最佳影片",
     "films": [
+      "One Battle After Another:2025",
       "Anora:2024",
       "Oppenheimer:2023",
       "Everything Everywhere All at Once:2022",
@@ -264,6 +335,8 @@
   "program52": {
     "title": "金马获奖选映",
     "films": [
+      "A Foggy Tale:2025",
+      "An Unfinished Film:2024",
       "A Sun:2019",
       "The Bold the Corrupt and the Beautiful:2017",
       "The Assassin:2015",
@@ -275,6 +348,8 @@
   "program53": {
     "title": "多伦多 · 人民选择奖",
     "films": [
+      "La bola negra:2026",
+      "Hamnet:2025",
       "The Life of Chuck:2024",
       "American Fiction:2023",
       "The Fabelmans:2022",
@@ -287,6 +362,9 @@
   "program54": {
     "title": "圣丹斯 · 美国剧情片评审团大奖",
     "films": [
+      "Josephine:2026",
+      "Atropia:2025",
+      "In the Summers:2024",
       "CODA:2021",
       "Minari:2020",
       "Clemency:2019",
