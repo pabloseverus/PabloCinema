@@ -1,0 +1,16 @@
+{
+  "title": "Pablo Cinema",
+  "description": "电影、剧集、导演与主题选映",
+  "author": "Pablo Cinema",
+  "widgets": [
+    {
+      "id": "pablo.cinema.rex",
+      "title": "Pablo Cinema",
+      "description": "电影、剧集、导演与主题选映",
+      "version": "2.0.0",
+      "author": "Pablo Cinema",
+      "url": "https://raw.githubusercontent.com/pabloseverus/PabloCinema/main/PabloCinema.js",
+      "requiredVersion": "0.0.1"
+    }
+  ]
+}
