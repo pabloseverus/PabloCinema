@@ -57,6 +57,7 @@
   "program19": {
     "title": "打破第四堵墙",
     "films": [
+      "Wayne’s World:1992",
       "Ferris Bueller's Day Off:1986",
       "Funny Games:1997",
       "High Fidelity:2000",
@@ -68,11 +69,24 @@
       "The Wolf of Wall Street:2013",
       "Annie Hall:1977"
     ],
-    "week": "2026-W53"
+    "week": "2026-W53",
+    "editorial": [
+      "Ferris Bueller's Day Off:1986",
+      "Funny Games:1997",
+      "High Fidelity:2000",
+      "The Big Short:2015",
+      "Alfie:1966",
+      "The Purple Rose of Cairo:1985",
+      "Deadpool:2016",
+      "Orlando:1992",
+      "The Wolf of Wall Street:2013",
+      "Annie Hall:1977"
+    ]
   },
   "selection20": {
     "title": "酷儿电影选映",
     "films": [
+      "My Beautiful Laundrette:1985",
       "Weekend:2011",
       "Beau Travail:1999",
       "All of Us Strangers:2023",
@@ -85,11 +99,25 @@
       "Happy Together:1997",
       "Brokeback Mountain:2005"
     ],
-    "week": "2026-W53"
+    "week": "2026-W53",
+    "editorial": [
+      "Weekend:2011",
+      "Beau Travail:1999",
+      "All of Us Strangers:2023",
+      "Paris Is Burning:1990",
+      "Moonlight:2016",
+      "Portrait of a Lady on Fire:2019",
+      "God's Own Country:2017",
+      "Stranger by the Lake:2013",
+      "Passages:2023",
+      "Happy Together:1997",
+      "Brokeback Mountain:2005"
+    ]
   },
   "selection21": {
     "title": "都市孤独选映",
     "films": [
+      "The Lonely Guy:1984",
       "Her:2013",
       "Rebels of the Neon God:1992",
       "Taxi Driver:1976",
@@ -101,11 +129,24 @@
       "Fallen Angels:1995",
       "Lost in Translation:2003"
     ],
-    "week": "2026-W53"
+    "week": "2026-W53",
+    "editorial": [
+      "Her:2013",
+      "Rebels of the Neon God:1992",
+      "Taxi Driver:1976",
+      "Millennium Mambo:2001",
+      "The Hole:1998",
+      "The Apartment:1960",
+      "Oslo August 31st:2011",
+      "Chungking Express:1994",
+      "Fallen Angels:1995",
+      "Lost in Translation:2003"
+    ]
   },
   "program22": {
     "title": "声音与空间",
     "films": [
+      "The Sound of Music:1965",
       "Memoria:2021",
       "The Conversation:1974",
       "Blow Out:1981",
@@ -115,11 +156,22 @@
       "Berberian Sound Studio:2012",
       "The Zone of Interest:2023"
     ],
-    "week": "2026-W53"
+    "week": "2026-W53",
+    "editorial": [
+      "Memoria:2021",
+      "The Conversation:1974",
+      "Blow Out:1981",
+      "Sound of Metal:2019",
+      "Under the Skin:2013",
+      "Arrival:2016",
+      "Berberian Sound Studio:2012",
+      "The Zone of Interest:2023"
+    ]
   },
   "program23": {
     "title": "女性视角",
     "films": [
+      "Certain Women:2016",
       "The Piano:1993",
       "The Lost Daughter:2021",
       "The Assistant:2019",
@@ -129,11 +181,22 @@
       "Aftersun:2022",
       "Cleo from 5 to 7:1962"
     ],
-    "week": "2026-W53"
+    "week": "2026-W53",
+    "editorial": [
+      "The Piano:1993",
+      "The Lost Daughter:2021",
+      "The Assistant:2019",
+      "The Substance:2024",
+      "Mustang:2015",
+      "The Souvenir:2019",
+      "Aftersun:2022",
+      "Cleo from 5 to 7:1962"
+    ]
   },
   "program24": {
     "title": "男性身体与欲望",
     "films": [
+      "The Rider:2017",
       "Querelle:1982",
       "The Living End:1992",
       "Sauvage:2018",
@@ -143,11 +206,22 @@
       "The Way He Looks:2014",
       "Beau Travail:1999"
     ],
-    "week": "2026-W53"
+    "week": "2026-W53",
+    "editorial": [
+      "Querelle:1982",
+      "The Living End:1992",
+      "Sauvage:2018",
+      "God's Own Country:2017",
+      "The Power of the Dog:2021",
+      "Beach Rats:2017",
+      "The Way He Looks:2014",
+      "Beau Travail:1999"
+    ]
   },
   "program25": {
     "title": "慢电影",
     "films": [
+      "The Death of Mr. Lazarescu:2005",
       "Still Life:2006",
       "Uncle Boonmee Who Can Recall His Past Lives:2010",
       "Sátántangó:1994",
@@ -155,11 +229,20 @@
       "An Elephant Sitting Still:2018",
       "Goodbye Dragon Inn:2003"
     ],
-    "week": "2026-W53"
+    "week": "2026-W53",
+    "editorial": [
+      "Still Life:2006",
+      "Uncle Boonmee Who Can Recall His Past Lives:2010",
+      "Sátántangó:1994",
+      "Stalker:1979",
+      "An Elephant Sitting Still:2018",
+      "Goodbye Dragon Inn:2003"
+    ]
   },
   "program26": {
     "title": "法国新极端主义",
     "films": [
+      "Twentynine Palms:2003",
       "Irreversible:2002",
       "Martyrs:2008",
       "Inside:2007",
@@ -167,11 +250,20 @@
       "In My Skin:2002",
       "Trouble Every Day:2001"
     ],
-    "week": "2026-W53"
+    "week": "2026-W53",
+    "editorial": [
+      "Irreversible:2002",
+      "Martyrs:2008",
+      "Inside:2007",
+      "High Tension:2003",
+      "In My Skin:2002",
+      "Trouble Every Day:2001"
+    ]
   },
   "program27": {
     "title": "作者恐怖",
     "films": [
+      "The Others:2001",
       "Get Out:2017",
       "The Witch:2015",
       "Possession:1981",
@@ -181,11 +273,22 @@
       "It Follows:2014",
       "Hereditary:2018"
     ],
-    "week": "2026-W53"
+    "week": "2026-W53",
+    "editorial": [
+      "Get Out:2017",
+      "The Witch:2015",
+      "Possession:1981",
+      "Raw:2016",
+      "Suspiria:2018",
+      "The Lighthouse:2019",
+      "It Follows:2014",
+      "Hereditary:2018"
+    ]
   },
   "program28": {
     "title": "梦境与超现实",
     "films": [
+      "Belle de Jour:1967",
       "Inland Empire:2006",
       "Persona:1966",
       "The Discreet Charm of the Bourgeoisie:1972",
@@ -194,7 +297,16 @@
       "Last Year at Marienbad:1961",
       "Mulholland Drive:2001"
     ],
-    "week": "2026-W53"
+    "week": "2026-W53",
+    "editorial": [
+      "Inland Empire:2006",
+      "Persona:1966",
+      "The Discreet Charm of the Bourgeoisie:1972",
+      "Perfect Blue:1997",
+      "The Holy Mountain:1973",
+      "Last Year at Marienbad:1961",
+      "Mulholland Drive:2001"
+    ]
   },
   "program29": {
     "title": "戛纳 · 金棕榈",
@@ -244,6 +356,20 @@
   "selection32": {
     "title": "Criterion 经典",
     "films": [
+      "I Shot Andy Warhol:1996",
+      "Michael Clayton:2007",
+      "Gunman's Walk:1958",
+      "Good Will Hunting:1997",
+      "The Shining:1980",
+      "The Sweet Hereafter:1997",
+      "Jay Kelly:2025",
+      "Ruggles of Red Gap:1935",
+      "Kung Fu Hustle:2004",
+      "Chocolat:1988",
+      "Career Girls:1997",
+      "Deliverance:1972",
+      "The Shop Around the Corner:1940",
+      "Grizzly Man:2005",
       "Wings of Desire:1987",
       "Paris Texas:1984",
       "Seven Samurai:1954",
